@@ -1,0 +1,99 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3e5d8;
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+  color: #333;
+}
+
+.card{
+  background: #fff;
+  border-radius: 1rem;
+  max-width: 650px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.image{
+  width: 100%;
+  border-radius: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.description h1{
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.description p{
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.prep{
+  background: #fdf1f6;
+  border-radius: 0.75rem;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.prep h2{
+  font-size: 1.2rem;
+  color: #7b2c4d;
+  margin-bottom: 0.75rem;
+}
+
+.prep ul{
+  list-style: none;
+}
+
+.prep li{
+  margin-bottom: 0.5rem;
+}
+
+.ingredients h2,
+.instructions h2{
+  color: #7b2c4d;
+  margin-bottom: 1rem;
+}
+
+.ingredients ul{
+  margin-left: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.ingredients li{
+  margin-bottom: 0.5rem;
+}
+
+.instructions ol{ /* In HTML:<ul> → unordered list → shows bullets (•) by default.
+<ol> → ordered list → shows numbers (1, 2, 3 …) by default.*/
+  margin-left: 1.5rem;
+  line-height: 1.6;
+}
+
+.instructions li{
+  margin-bottom: 0.75rem;
+}
+
+.instructions li::marker{ /*::marker is a CSS pseudo-element that lets you 
+  style the bullet or number of a list item.Without it, the marker (• or 1., 2., 3.) takes the 
+  browser’s default style.With it, you can change:Color,Font-weight.Font-sizeEven replace 
+  with emoji or special symbols*/
+  font-weight: bold;
+  color: #7b2c4d;
+}
+
+
+
+
+
+
